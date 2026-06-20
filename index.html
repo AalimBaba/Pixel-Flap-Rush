@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <title>Pixel Flap Rush</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="cabinet" aria-label="Pixel Flap Rush arcade cabinet">
+    <section class="screen-wrap">
+      <div class="top-panel">
+        <div>
+          <p class="eyebrow">Pixel Flap Rush</p>
+          <h1>Flappy Bird</h1>
+        </div>
+        <div class="status-row" aria-label="Game status">
+          <span id="modeLabel">Solo</span>
+          <span id="bestLabel">Best 0</span>
+        </div>
+      </div>
+
+      <canvas id="game" width="480" height="270" aria-label="Pixel Flap Rush game canvas"></canvas>
+
+      <div class="controls-panel">
+        <button id="soloBtn" class="arcade-button active" type="button">Solo</button>
+        <button id="dualBtn" class="arcade-button" type="button">Dual</button>
+        <button id="restartBtn" class="arcade-button accent" type="button">Restart</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="./game.js" defer></script>
+</body>
+</html>
